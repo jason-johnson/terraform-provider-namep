@@ -3,7 +3,7 @@
 {
 	"name": "Go",
 	// Or use a Dockerfile or Docker Compose file. More info: https://containers.dev/guide/dockerfile
-	"image": "mcr.microsoft.com/devcontainers/go:2-1.25-bookworm",
+	"image": "mcr.microsoft.com/devcontainers/go:2-1.26-bookworm",
 	"features": {
 		"ghcr.io/devcontainers/features/terraform:1": {},
 		"ghcr.io/stuartleeks/dev-container-features/shell-history:0": {},

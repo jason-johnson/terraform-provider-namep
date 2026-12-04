@@ -10,7 +10,7 @@ After the container is created, continue with [Set Up the Repository](#set-up-th
 
 ## Manual Prerequisites
 
-- [Go](https://go.dev/doc/install) 1.25 or later
+- [Go](https://go.dev/doc/install) 1.26 or later
 - [Terraform](https://developer.hashicorp.com/terraform/install) 1.8 or later
 - An Azure account and the [Azure CLI](https://learn.microsoft.com/cli/azure/install-azure-cli) for tests and data updates that query Azure
 
